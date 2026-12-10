@@ -1,4 +1,4 @@
-jupyterlab==4.4.4
+jupyterlab==4.5.11
 ipywidgets
 scikit-learn==1.7.0
 statsmodels==0.14.5
